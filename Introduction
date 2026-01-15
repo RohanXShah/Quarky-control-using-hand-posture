@@ -1,0 +1,7 @@
+Human–robot interaction is moving beyond buttons, switches, and joysticks toward more natural and intuitive forms of control. The Quarky Control Using Hand Posture project is built around this idea, focusing on using simple hand postures to control a Quarky robot in real time.
+
+In this project, a camera is used to capture the user’s hand movements, which are then processed using hand posture recognition techniques. Each recognized posture is mapped to a specific command, allowing the robot to move, turn, or stop based on how the user positions their hand. This creates a direct and responsive connection between human gestures and robotic actions.
+
+The goal of this project is to make robot control easier and more engaging, especially for students and beginners who may find traditional control interfaces less intuitive. By removing physical controllers, the system encourages experimentation and helps users better understand the relationship between perception, decision-making, and motion in robotics.
+
+Overall, this project demonstrates a practical application of computer vision in robotics and highlights how gesture-based control can enhance learning, interaction, and future human–machine interfaces.
